@@ -8,14 +8,14 @@
 
 The **Piloterr Cointelegraph Scraper API** lets you extract public data from Cointelegraph as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Cointelegraph Article API** — Read one Cointelegraph story.
+- **Cointelegraph Article API** — Cointelegraph article API: read one Cointelegraph story from its URL and get the article as structured data.
 - **Cointelegraph Search API** — List Cointelegraph stories from the front page or a keyword.
 
 Use it for media monitoring, news aggregation, sentiment analysis, market intelligence or grounding LLM answers with fresh articles.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Cointelegraph Article API](#cointelegraph-article-api) | `/v2/cointelegraph/article` | 100 | Read one Cointelegraph story. |
+| [Cointelegraph Article API](#cointelegraph-article-api) | `/v2/cointelegraph/article` | 100 | Cointelegraph article API |
 | [Cointelegraph Search API](#cointelegraph-search-api) | `/v2/cointelegraph/search` | 100 | List Cointelegraph stories from the front page or a keyword. |
 
 ## Table of contents
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Cointelegraph Article API
 
-Read one Cointelegraph story.
+Cointelegraph article API: read one Cointelegraph story from its URL and get the article as structured data.
 
 `GET | POST https://api.piloterr.com/v2/cointelegraph/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
